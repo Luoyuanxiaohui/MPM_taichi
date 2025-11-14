@@ -1,0 +1,22 @@
+name: mpm_taichi
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - jupyter
+  - jupyterlab
+  - h5py
+  - pip
+  - pip:
+    - taichi
+    - taichi-nightly
+    - pyvista
+    - meshio
+    - vtk
+    - pyyaml
+    - tqdm
